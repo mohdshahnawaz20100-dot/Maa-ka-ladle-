@@ -23,8 +23,8 @@ from telethon.tl.types import (DocumentAttributeAudio, DocumentAttributeFilename
 
 # ───────────────────────── config ─────────────────────────
 
-BOT_TOKEN = "token dalo"
-OWNER_ID = 0          # 0 = first /start claims ownership
+BOT_TOKEN = "9221759764:AAGA4qKG9qO7LwnuRU1ozZ1GiDiABVeJeRY"
+OWNER_ID = 9080942526      # 0 = first /start claims ownership
 
 # public telegram desktop pair — dont change this
 PUB_ID = 2040
